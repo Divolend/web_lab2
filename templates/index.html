@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Главная{% endblock %}
+{% block content %}
+<h1>Лабораторная работа №2. Работа с данными запроса</h1>
+<div class="list-group mt-4">
+    <a href="/url_params?name=test&value=123" class="list-group-item list-group-item-action">Параметры URL</a>
+    <a href="/headers" class="list-group-item list-group-item-action">Заголовки запроса</a>
+    <a href="/cookies" class="list-group-item list-group-item-action">Cookies</a>
+    <a href="/login" class="list-group-item list-group-item-action">Форма авторизации</a>
+    <a href="/phone" class="list-group-item list-group-item-action">Проверка номера телефона</a>
+</div>
+{% endblock %}

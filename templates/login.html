@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}Авторизация{% endblock %}
+{% block content %}
+<h1>Форма авторизации</h1>
+<form method="post" class="mt-3" style="max-width: 400px;">
+    <div class="mb-3">
+        <label for="login" class="form-label">Логин</label>
+        <input type="text" class="form-control" id="login" name="login" required>
+    </div>
+    <div class="mb-3">
+        <label for="password" class="form-label">Пароль</label>
+        <input type="password" class="form-control" id="password" name="password" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Войти</button>
+</form>
+
+{% if form_data %}
+<div class="mt-4">
+    <h5>Данные формы</h5>
+    <table class="table table-striped" style="max-width: 400px;">
+        <thead>
+            <tr><th>Поле</th><th>Значение</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Логин</td><td>{{ form_data.login }}</td></tr>
+            <tr><td>Пароль</td><td>{{ form_data.password }}</td></tr>
+        </tbody>
+    </table>
+</div>
+{% endif %}
+{% endblock %}
